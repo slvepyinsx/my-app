@@ -56,7 +56,11 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
+<<<<<<< HEAD
             Hello Kiky
+=======
+            Documentation
+>>>>>>> 3f674de (quiz test)
           </a>
         </div>
       </main>
